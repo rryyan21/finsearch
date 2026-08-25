@@ -1,0 +1,42 @@
+[
+  {
+    "query": "AI infrastructure spending",
+    "relevant_tickers": ["META", "AMZN", "MSFT", "GOOGL", "NVDA", "ORCL"]
+  },
+  {
+    "query": "cybersecurity risk",
+    "relevant_tickers": ["JPM", "BLK", "GS", "MS", "V", "MA"]
+  },
+  {
+    "query": "supply chain risk in China",
+    "relevant_tickers": ["NVDA", "AMD", "BA", "AAPL", "TSLA"]
+  },
+  {
+    "query": "data center investment",
+    "relevant_tickers": ["AMZN", "MSFT", "GOOGL", "META", "ORCL", "NVDA"]
+  },
+  {
+    "query": "advertising revenue",
+    "relevant_tickers": ["META", "GOOGL"]
+  },
+  {
+    "query": "interest rate exposure",
+    "relevant_tickers": ["JPM", "BAC", "GS", "MS", "BLK", "SCHW"]
+  },
+  {
+    "query": "semiconductor demand",
+    "relevant_tickers": ["AMD", "NVDA", "INTC", "AVGO", "QCOM"]
+  },
+  {
+    "query": "capital expenditures",
+    "relevant_tickers": ["META", "AMZN", "MSFT", "GOOGL", "T", "VZ", "DIS"]
+  },
+  {
+    "query": "cloud computing revenue",
+    "relevant_tickers": ["AMZN", "MSFT", "GOOGL", "ORCL"]
+  },
+  {
+    "query": "AI regulatory risk",
+    "relevant_tickers": ["META", "GOOGL", "MSFT", "NVDA", "TSLA"]
+  }
+]
