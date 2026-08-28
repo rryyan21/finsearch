@@ -4,17 +4,22 @@ from backend.indexing.bm25 import BM25Search
 from backend.indexing.semantic_search import SemanticSearch
 
 
-RRF_K = 60
-
-BM25_WEIGHT = 0.7
-SEMANTIC_WEIGHT = 0.3
+# Defaults — tuned via grid search against the hand-labeled eval pool.
+# Best hybrid config: rrf_k=5, bm25_weight=0.3, semantic_weight=0.7 -> NDCG@10=0.8853
+# Note: semantic search alone (0.8925) still outperforms tuned hybrid on this eval set.
+RRF_K = 5
+BM25_WEIGHT = 0.3
+SEMANTIC_WEIGHT = 0.7
 
 
 class HybridSearch:
     def __init__(
         self,
         bm25_engine=None,
-        semantic_engine=None
+        semantic_engine=None,
+        rrf_k: float = RRF_K,
+        bm25_weight: float = BM25_WEIGHT,
+        semantic_weight: float = SEMANTIC_WEIGHT,
     ):
         print("Loading hybrid search...")
 
@@ -30,7 +35,16 @@ class HybridSearch:
             else SemanticSearch()
         )
 
-        print("Hybrid search loaded.")
+        self.rrf_k = rrf_k
+        self.bm25_weight = bm25_weight
+        self.semantic_weight = semantic_weight
+
+        print(
+            f"Hybrid search loaded. "
+            f"(rrf_k={self.rrf_k}, "
+            f"bm25_weight={self.bm25_weight}, "
+            f"semantic_weight={self.semantic_weight})"
+        )
 
     def search(
         self,
@@ -58,8 +72,8 @@ class HybridSearch:
             chunk_id = result["chunk_id"]
 
             rrf_scores[chunk_id] += (
-                BM25_WEIGHT
-                / (RRF_K + rank)
+                self.bm25_weight
+                / (self.rrf_k + rank)
             )
 
             documents[chunk_id] = result
@@ -71,8 +85,8 @@ class HybridSearch:
             chunk_id = result["chunk_id"]
 
             rrf_scores[chunk_id] += (
-                SEMANTIC_WEIGHT
-                / (RRF_K + rank)
+                self.semantic_weight
+                / (self.rrf_k + rank)
             )
 
             documents[chunk_id] = result

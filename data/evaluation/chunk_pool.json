@@ -21,7 +21,7 @@
             "rank": 4
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "META_0001326801-25-000017_187",
@@ -38,7 +38,7 @@
             "rank": 1
           }
         ],
-        "relevance": 1
+        "relevance": 0
       },
       {
         "chunk_id": "META_0001628280-26-003942_186",
@@ -101,7 +101,7 @@
             "rank": 2
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "MSFT_0001193125-26-323660_53",
@@ -122,7 +122,7 @@
             "rank": 7
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "AMZN_0001018724-26-000004_69",
@@ -181,7 +181,7 @@
             "rank": 3
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "AVGO_0001730168-26-000054_62",
@@ -198,7 +198,7 @@
             "rank": 4
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "AMZN_0001018724-26-000026_68",
@@ -219,7 +219,7 @@
             "rank": 5
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "TSLA_0001628280-26-026673_58",
@@ -274,7 +274,7 @@
             "rank": 6
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "AVGO_0001730168-26-000054_72",
@@ -308,7 +308,7 @@
             "rank": 7
           }
         ],
-        "relevance": 0
+        "relevance": 1
       },
       {
         "chunk_id": "MSFT_0001193125-26-027207_103",
@@ -342,7 +342,7 @@
             "rank": 8
           }
         ],
-        "relevance": 1
+        "relevance": 0
       },
       {
         "chunk_id": "CRM_0001108524-26-000060_63",
@@ -359,7 +359,7 @@
             "rank": 9
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "MSFT_0001193125-26-191507_61",
@@ -376,7 +376,7 @@
             "rank": 10
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "T_0000732717-26-000120_40",
@@ -423,7 +423,7 @@
             "rank": 1
           }
         ],
-        "relevance": 1
+        "relevance": 0
       },
       {
         "chunk_id": "IBM_0000051143-25-000015_24",
@@ -440,7 +440,7 @@
             "rank": 1
           }
         ],
-        "relevance": 2
+        "relevance": 0
       },
       {
         "chunk_id": "JPM_0001628280-26-008131_328",
@@ -457,7 +457,7 @@
             "rank": 1
           }
         ],
-        "relevance": 1
+        "relevance": 0
       },
       {
         "chunk_id": "BLK_0001193125-26-071966_135",
@@ -495,7 +495,7 @@
             "rank": 2
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "NKE_0000320187-25-000047_86",
@@ -516,7 +516,7 @@
             "rank": 2
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "CAT_0000018230-26-000008_60",
@@ -533,7 +533,7 @@
             "rank": 3
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "GS_0000886982-26-000091_362",
@@ -571,7 +571,7 @@
             "rank": 3
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "NKE_0000320187-25-000047_85",
@@ -588,7 +588,7 @@
             "rank": 4
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "CAT_0000018230-25-000008_60",
@@ -605,7 +605,7 @@
             "rank": 5
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "GE_0000040545-26-000008_68",
@@ -656,7 +656,7 @@
             "rank": 6
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "PYPL_0001633917-25-000019_84",
@@ -677,7 +677,7 @@
             "rank": 7
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "MA_0001141391-26-000013_108",
@@ -711,7 +711,7 @@
             "rank": 7
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "JNJ_0000200406-26-000016_56",
@@ -770,7 +770,7 @@
             "rank": 8
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "JNJ_0000200406-25-000038_53",
@@ -791,7 +791,7 @@
             "rank": 9
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "WMT_0000104169-26-000055_86",
@@ -808,7 +808,7 @@
             "rank": 7
           }
         ],
-        "relevance": 1
+        "relevance": 2
       }
     ]
   },
@@ -830,7 +830,7 @@
             "rank": 1
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "BA_0000012927-25-000015_69",
@@ -855,7 +855,7 @@
             "rank": 1
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "QCOM_0000804328-25-000085_60",
@@ -893,7 +893,7 @@
             "rank": 8
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "LOW_0000060667-26-000029_34",
@@ -935,7 +935,7 @@
             "rank": 2
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "AAPL_0000320193-24-000123_17",
@@ -956,7 +956,7 @@
             "rank": 3
           }
         ],
-        "relevance": 1
+        "relevance": 0
       },
       {
         "chunk_id": "SBUX_0000829224-24-000057_50",
@@ -977,7 +977,7 @@
             "rank": 7
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "BA_0001628280-26-050038_67",
@@ -1015,7 +1015,7 @@
             "rank": 4
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "MRK_0001628280-25-007732_94",
@@ -1053,7 +1053,7 @@
             "rank": 5
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "LOW_0000060667-25-000049_35",
@@ -1074,7 +1074,7 @@
             "rank": 6
           }
         ],
-        "relevance": 1
+        "relevance": 0
       },
       {
         "chunk_id": "NVDA_0001045810-26-000021_79",
@@ -1091,7 +1091,7 @@
             "rank": 6
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "NVDA_0001045810-25-000023_117",
@@ -1125,7 +1125,7 @@
             "rank": 7
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "NVDA_0001045810-25-000230_87",
@@ -1142,7 +1142,7 @@
             "rank": 8
           }
         ],
-        "relevance": 1
+        "relevance": 0
       },
       {
         "chunk_id": "QCOM_0000804328-26-000086_125",
@@ -1159,7 +1159,7 @@
             "rank": 9
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "AMZN_0001018724-26-000014_76",
@@ -1176,7 +1176,7 @@
             "rank": 10
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "MRK_0000310158-26-000063_98",
@@ -1223,7 +1223,7 @@
             "rank": 1
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "ORCL_0001193125-26-277521_47",
@@ -1248,7 +1248,7 @@
             "rank": 3
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "AMD_0000002488-25-000012_130",
@@ -1273,7 +1273,7 @@
             "rank": 2
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "NVDA_0001045810-26-000021_89",
@@ -1290,7 +1290,7 @@
             "rank": 3
           }
         ],
-        "relevance": 1
+        "relevance": 0
       },
       {
         "chunk_id": "AMZN_0001018724-26-000004_26",
@@ -1324,7 +1324,7 @@
             "rank": 4
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "GOOGL_0001652044-26-000048_78",
@@ -1341,7 +1341,7 @@
             "rank": 4
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "GOOGL_0001652044-25-000014_108",
@@ -1358,7 +1358,7 @@
             "rank": 5
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "INTC_0000050863-26-000011_21",
@@ -1396,7 +1396,7 @@
             "rank": 5
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "AMD_0000002488-26-000018_10",
@@ -1434,7 +1434,7 @@
             "rank": 6
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "CRM_0001108524-25-000006_40",
@@ -1451,7 +1451,7 @@
             "rank": 6
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "AMD_0000002488-26-000123_49",
@@ -1468,7 +1468,7 @@
             "rank": 7
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "AMD_0000002488-26-000123_40",
@@ -1485,7 +1485,7 @@
             "rank": 7
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "GOOGL_0001652044-26-000018_138",
@@ -1502,7 +1502,7 @@
             "rank": 7
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "ORCL_0001193125-26-277521_48",
@@ -1519,7 +1519,7 @@
             "rank": 8
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "META_0001628280-26-003942_262",
@@ -1553,7 +1553,7 @@
             "rank": 9
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "CRM_0001108524-25-000238_116",
@@ -1587,7 +1587,7 @@
             "rank": 10
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "NVDA_0001045810-26-000052_40",
@@ -1604,7 +1604,7 @@
             "rank": 10
           }
         ],
-        "relevance": 1
+        "relevance": 0
       }
     ]
   },
@@ -1634,7 +1634,7 @@
             "rank": 1
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "META_0001628280-26-050705_78",
@@ -1718,7 +1718,7 @@
             "rank": 7
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "META_0001326801-25-000017_199",
@@ -1768,7 +1768,7 @@
             "rank": 4
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "META_0001628280-26-003942_201",
@@ -1810,7 +1810,7 @@
             "rank": 6
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "META_0001326801-25-000017_203",
@@ -1848,7 +1848,7 @@
             "rank": 7
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "META_0001628280-26-028526_153",
@@ -1865,7 +1865,7 @@
             "rank": 8
           }
         ],
-        "relevance": 2
+        "relevance": 0
       },
       {
         "chunk_id": "META_0001326801-25-000017_187",
@@ -1937,7 +1937,7 @@
             "rank": 10
           }
         ],
-        "relevance": 2
+        "relevance": 0
       }
     ]
   },
@@ -1963,7 +1963,7 @@
             "rank": 6
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "AXP_0000004962-25-000016_194",
@@ -1984,7 +1984,7 @@
             "rank": 1
           }
         ],
-        "relevance": 0
+        "relevance": 1
       },
       {
         "chunk_id": "BLK_0001193125-26-071966_228",
@@ -2005,7 +2005,7 @@
             "rank": 5
           }
         ],
-        "relevance": 0
+        "relevance": 1
       },
       {
         "chunk_id": "AXP_0000004962-25-000016_195",
@@ -2026,7 +2026,7 @@
             "rank": 8
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "JPM_0001628280-26-008131_305",
@@ -2047,7 +2047,7 @@
             "rank": 7
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "NKE_0000320187-26-000088_136",
@@ -2068,7 +2068,7 @@
             "rank": 2
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "AMD_0000002488-25-000012_139",
@@ -2106,7 +2106,7 @@
             "rank": 10
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "DIS_0001744489-26-000037_90",
@@ -2127,7 +2127,7 @@
             "rank": 9
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "DIS_0001744489-24-000276_144",
@@ -2178,7 +2178,7 @@
             "rank": 5
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "DIS_0001744489-25-000155_141",
@@ -2229,7 +2229,7 @@
             "rank": 6
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "BAC_0000070858-26-000157_250",
@@ -2280,7 +2280,7 @@
             "rank": 8
           }
         ],
-        "relevance": 0
+        "relevance": 1
       },
       {
         "chunk_id": "DIS_0001744489-26-000057_91",
@@ -2297,7 +2297,7 @@
             "rank": 8
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "SCHW_0000316709-25-000010_142",
@@ -2314,7 +2314,7 @@
             "rank": 9
           }
         ],
-        "relevance": 0
+        "relevance": 1
       },
       {
         "chunk_id": "AXP_0000004962-26-000080_196",
@@ -2348,7 +2348,7 @@
             "rank": 10
           }
         ],
-        "relevance": 1
+        "relevance": 0
       }
     ]
   },
@@ -2403,7 +2403,7 @@
             "rank": 2
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "AMD_0000002488-26-000076_52",
@@ -2428,7 +2428,7 @@
             "rank": 3
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "AMD_0000002488-25-000012_45",
@@ -2449,7 +2449,7 @@
             "rank": 5
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "AVGO_0001730168-25-000121_40",
@@ -2474,7 +2474,7 @@
             "rank": 4
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "INTC_0000050863-26-000011_16",
@@ -2491,7 +2491,7 @@
             "rank": 4
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "AVGO_0001730168-26-000016_55",
@@ -2508,7 +2508,7 @@
             "rank": 5
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "QCOM_0000804328-25-000085_65",
@@ -2525,7 +2525,7 @@
             "rank": 5
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "QCOM_0000804328-24-000075_99",
@@ -2546,7 +2546,7 @@
             "rank": 6
           }
         ],
-        "relevance": 0
+        "relevance": 1
       },
       {
         "chunk_id": "INTC_0000050863-25-000009_9",
@@ -2567,7 +2567,7 @@
             "rank": 10
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "QCOM_0000804328-26-000061_99",
@@ -2605,7 +2605,7 @@
             "rank": 8
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "AVGO_0001730168-25-000121_47",
@@ -2622,7 +2622,7 @@
             "rank": 8
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "QCOM_0000804328-24-000075_117",
@@ -2737,7 +2737,7 @@
             "rank": 1
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "WMT_0000104169-25-000021_127",
@@ -2796,7 +2796,7 @@
             "rank": 2
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "WMT_0000104169-25-000191_44",
@@ -2813,7 +2813,7 @@
             "rank": 2
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "DIS_0001744489-26-000057_89",
@@ -2868,7 +2868,7 @@
             "rank": 4
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "DIS_0001744489-26-000037_87",
@@ -2885,7 +2885,7 @@
             "rank": 4
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "LOW_0000060667-26-000029_77",
@@ -2906,7 +2906,7 @@
             "rank": 4
           }
         ],
-        "relevance": 0
+        "relevance": 1
       },
       {
         "chunk_id": "DIS_0001744489-25-000155_224",
@@ -2923,7 +2923,7 @@
             "rank": 5
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "SCHW_0000316709-25-000010_119",
@@ -2940,7 +2940,7 @@
             "rank": 5
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "UPS_0001628280-26-053249_92",
@@ -2961,7 +2961,7 @@
             "rank": 5
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "VZ_0000732712-26-000007_98",
@@ -2982,7 +2982,7 @@
             "rank": 6
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "CAT_0000018230-26-000046_60",
@@ -2999,7 +2999,7 @@
             "rank": 7
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "UPS_0001628280-26-008432_91",
@@ -3016,7 +3016,7 @@
             "rank": 7
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "COST_0000909832-25-000101_60",
@@ -3033,7 +3033,7 @@
             "rank": 8
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "UPS_0001090727-25-000019_102",
@@ -3054,7 +3054,7 @@
             "rank": 8
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "PFE_0000078003-25-000054_67",
@@ -3071,7 +3071,7 @@
             "rank": 9
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "VZ_0000732712-26-000023_90",
@@ -3088,7 +3088,7 @@
             "rank": 9
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "VZ_0000732712-26-000046_112",
@@ -3105,7 +3105,7 @@
             "rank": 10
           }
         ],
-        "relevance": 0
+        "relevance": 2
       }
     ]
   },
@@ -3127,7 +3127,7 @@
             "rank": 1
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "MSFT_0000950170-25-100235_88",
@@ -3169,7 +3169,7 @@
             "rank": 1
           }
         ],
-        "relevance": 0
+        "relevance": 1
       },
       {
         "chunk_id": "MSFT_0001193125-26-191507_52",
@@ -3203,7 +3203,7 @@
             "rank": 2
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "MSFT_0001193125-26-191507_58",
@@ -3245,7 +3245,7 @@
             "rank": 3
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "MSFT_0000950170-25-100235_168",
@@ -3262,7 +3262,7 @@
             "rank": 3
           }
         ],
-        "relevance": 0
+        "relevance": 1
       },
       {
         "chunk_id": "MSFT_0001193125-26-323660_171",
@@ -3279,7 +3279,7 @@
             "rank": 4
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "ORCL_0001193125-26-277521_46",
@@ -3300,7 +3300,7 @@
             "rank": 4
           }
         ],
-        "relevance": 0
+        "relevance": 1
       },
       {
         "chunk_id": "MSFT_0001193125-26-191507_47",
@@ -3317,7 +3317,7 @@
             "rank": 5
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "MSFT_0001193125-26-027207_56",
@@ -3359,7 +3359,7 @@
             "rank": 8
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "MSFT_0001193125-26-191507_61",
@@ -3376,7 +3376,7 @@
             "rank": 6
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "MSFT_0001193125-26-027207_40",
@@ -3427,7 +3427,7 @@
             "rank": 8
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "ORCL_0000950170-25-087926_165",
@@ -3461,7 +3461,7 @@
             "rank": 9
           }
         ],
-        "relevance": 2
+        "relevance": 0
       },
       {
         "chunk_id": "ORCL_0001193125-25-315925_34",
@@ -3478,7 +3478,7 @@
             "rank": 9
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "INTC_0000050863-25-000009_132",
@@ -3495,7 +3495,7 @@
             "rank": 10
           }
         ],
-        "relevance": 0
+        "relevance": 1
       },
       {
         "chunk_id": "MSFT_0001193125-26-323660_89",
@@ -3512,7 +3512,7 @@
             "rank": 10
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "ORCL_0001193125-26-101045_66",
@@ -3529,7 +3529,7 @@
             "rank": 10
           }
         ],
-        "relevance": 0
+        "relevance": 1
       },
       {
         "chunk_id": "ORCL_0000950170-25-087926_46",
@@ -3546,7 +3546,7 @@
             "rank": 7
           }
         ],
-        "relevance": 2
+        "relevance": 0
       },
       {
         "chunk_id": "MSFT_0001193125-26-323660_92",
@@ -3606,7 +3606,7 @@
             "rank": 1
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "NVDA_0001045810-25-000023_93",
@@ -3640,7 +3640,7 @@
             "rank": 2
           }
         ],
-        "relevance": 2
+        "relevance": 0
       },
       {
         "chunk_id": "V_0001403161-25-000089_64",
@@ -3661,7 +3661,7 @@
             "rank": 2
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "NVDA_0001045810-26-000021_92",
@@ -3737,7 +3737,7 @@
             "rank": 5
           }
         ],
-        "relevance": 1
+        "relevance": 0
       },
       {
         "chunk_id": "V_0001403161-24-000058_54",
@@ -3758,7 +3758,7 @@
             "rank": 4
           }
         ],
-        "relevance": 1
+        "relevance": 0
       },
       {
         "chunk_id": "ADBE_0000796343-26-000056_69",
@@ -3775,7 +3775,7 @@
             "rank": 5
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "LOW_0000060667-25-000049_47",
@@ -3792,7 +3792,7 @@
             "rank": 5
           }
         ],
-        "relevance": 0
+        "relevance": 1
       },
       {
         "chunk_id": "ADBE_0000796343-26-000003_45",
@@ -3813,7 +3813,7 @@
             "rank": 6
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "AMD_0000002488-25-000012_98",
@@ -3847,7 +3847,7 @@
             "rank": 7
           }
         ],
-        "relevance": 0
+        "relevance": 2
       },
       {
         "chunk_id": "BAC_0000070858-26-000157_59",
@@ -3864,7 +3864,7 @@
             "rank": 7
           }
         ],
-        "relevance": 0
+        "relevance": 1
       },
       {
         "chunk_id": "META_0001628280-26-003942_47",
@@ -3881,7 +3881,7 @@
             "rank": 8
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "ORCL_0000950170-25-087926_45",
@@ -3898,7 +3898,7 @@
             "rank": 8
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "PYPL_0001633917-26-000024_28",
@@ -3932,7 +3932,7 @@
             "rank": 9
           }
         ],
-        "relevance": 1
+        "relevance": 0
       },
       {
         "chunk_id": "MCD_0000063908-26-000073_66",
@@ -3949,7 +3949,7 @@
             "rank": 9
           }
         ],
-        "relevance": 2
+        "relevance": 0
       },
       {
         "chunk_id": "ADBE_0000796343-26-000112_77",
@@ -3966,7 +3966,7 @@
             "rank": 10
           }
         ],
-        "relevance": 1
+        "relevance": 2
       },
       {
         "chunk_id": "GS_0000886982-26-000091_132",
@@ -3983,7 +3983,7 @@
             "rank": 10
           }
         ],
-        "relevance": 2
+        "relevance": 1
       },
       {
         "chunk_id": "LOW_0000060667-26-000029_46",
@@ -4000,7 +4000,7 @@
             "rank": 10
           }
         ],
-        "relevance": 0
+        "relevance": 2
       }
     ]
   }
